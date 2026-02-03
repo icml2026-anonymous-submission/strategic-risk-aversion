@@ -1,0 +1,12 @@
+numpy
+gym
+gymnasium
+pettingzoo
+numba
+matplotlib
+imageio
+wandb
+setproctitle
+tensorboardX
+cloudpickle
+psutil
